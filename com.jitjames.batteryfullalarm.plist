@@ -12,7 +12,7 @@
     </array>
 
     <key>WorkingDirectory</key>
-    <string>/Users/jitjames/Downloads/vibes/batteryfullalarm</string>
+    <string>/usr/local/bin</string>
 
     <key>RunAtLoad</key>
     <true/>
@@ -21,8 +21,8 @@
     <false/>
 
     <key>StandardOutPath</key>
-    <string>/Users/jitjames/Library/Logs/batteryfullalarm.log</string>
+    <string>$(eval echo ~$USER)/Library/Logs/batteryfullalarm.log</string>
     <key>StandardErrorPath</key>
-    <string>/Users/jitjames/Library/Logs/batteryfullalarm.log</string>
+    <string>$(eval echo ~$USER)/Library/Logs/batteryfullalarm.log</string>
 </dict>
 </plist>

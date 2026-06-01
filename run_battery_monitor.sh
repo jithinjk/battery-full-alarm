@@ -3,13 +3,14 @@
 # Battery Full Alarm Service
 # Monitors battery and speaks alert when full
 
-cd "/Users/jitjames/Downloads/vibes/batteryfullalarm"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+cd "$SCRIPT_DIR"
 
 # Activate virtual environment
 source .venv/bin/activate
 
 # Set Python path
-export PYTHONPATH="/Users/jitjames/Downloads/vibes/batteryfullalarm:$PYTHONPATH"
+export PYTHONPATH="$SCRIPT_DIR:$PYTHONPATH"
 
 # Create log directory if needed
 mkdir -p ~/Library/Logs
